@@ -1,0 +1,11 @@
+{
+  "name": "Civic Connect",
+  "short_name": "Civic Connect",
+  "description": "Report and track civic issues in your community",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": []
+}
