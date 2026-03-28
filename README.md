@@ -82,5 +82,3 @@ This will run `npm-run-all` which automatically boots up Vite and the Convex dev
 For information on how to securely deploy this project robustly, check out the [Convex Hosting and Deployment](https://docs.convex.dev/production/) guide and deploy the frontend to services like Vercel, Netlify, or Cloudflare Pages.
 
 ---
-
-*This application was originally scaffolded with [Convex's Chef](https://chef.convex.dev).*
